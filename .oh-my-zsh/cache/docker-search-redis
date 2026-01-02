@@ -1,0 +1,4 @@
+result=( ${(Q)"${(z)$(<<\EO:result
+'redis' 'redislabs/redisearch' 'redislabs/redisinsight' 'redis/redis-stack-server' 'redis/redis-stack' 'redislabs/rebloom' 'redislabs/redis' 'redislabs/rejson' 'redislabs/redismod' 'redislabs/redisgraph' 'redislabs/redistimeseries' 'redislabs/operator' 'redislabs/operator-internal' 'redislabs/redis-py' 'redislabs/redis-webcli' 'redislabs/redisgears' 'redislabs/k8s-controller-internal' 'redislabs/memtier_benchmark' 'redislabs/ng-redis-raft' 'redislabs/k8s-controller' 'redislabs/olmtest' 'redislabs/redisai' 'redis/redisinsight' 'redislabs/olm-bundle' 'bitnami/redis'
+EO:result
+)}"} )

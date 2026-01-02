@@ -1,0 +1,277 @@
+alias clean-packages='sudo apt-get autoremove && sudo apt-get autoclean && sudo apt-get clean'
+alias top=htop
+
+alias typing-tutor='gtypist'
+alias touch-typing-picture='feh ~/Pictures/touchtyping-2.png'
+
+alias cat='bat'
+
+# unicode character map
+alias character-map-unicode='gucharmap'
+
+# Hardware related
+alias system-hardware-information='inxi -Fxz'
+alias hardware-information='inxi -Fxz'
+
+#alias c='clear && cargo fmt && cargo run quiet'
+
+# List git aliases
+alias git-commands='alias | grep -i git | sort -R' 
+
+## Less is more
+alias more=less
+
+## free your mind
+alias matrix='cmatrix -u10'
+
+## Have you mooed todat
+#alias moo='apt-get moo'
+#alias cow='apt-get moo'
+alias cow='fortune | cowsay'
+alias cowsay='fortune | cowsay'
+alias rm='rm -i'
+# speak
+alias speak='espeak -s 130'
+
+#alias du='du -hs'
+alias du='ncdu'
+#alias df='df -h'
+alias df='duf'
+
+alias dmesg='dmesg -eHT'
+alias syslog-errors='grep error /var/log/syslog'
+
+alias iotop='sudo iotop -o'
+alias display-ubuntu-installed='neofetch'
+alias ubuntu-version='neofetch && cat /etc/lsb-release'
+alias linux-version='neofetch && cat /etc/lsb-release'
+alias manjaro-version='neofetch && cat /etc/lsb-release'
+alias powersave='sudo cpupower frequency-set --governor powersave'
+alias powerperformance='sudo cpupower frequency-set --governor performance'
+alias powerondemand='sudo cpupower frequency-set --governor ondemand'
+alias powerconservative='sudo cpupower frequency-set --governor conservative'
+alias vi=vim
+# alias t="sensors | grep Core | awk '{ print \$1 \" \"  \$2  \"  \" \$3}'"
+alias t='sensors | grep -i tctl && sensors | grep -i fan[1-2]'
+alias wireless-monitor=wavemon
+alias wireless-watch='sudo watch -n1 iwconfig'
+alias install-texlive='sudo apt-get install texlive-latex-base texlive-latex-extra texlive-latex-recommended texlive-fonts-recommended sudo texlive-fonts-extra'
+#alias install-texlive='sudo pacman -S texlive-latexextra texlive-core texlive-bin texlive-fontsextra texlive-formatsextra'
+#alias update='sudo apt-get update && sudo apt-get upgrade && sudo apt-get autoremove && sudo apt-get autoclean'
+alias u='update'
+
+# clear eveything including scroll buffer
+alias cls="echo -ne '\033c'"
+# CPU stress test
+alias stress-cpu='sudo stress --cpu 12 --timeout 120'
+# Get current CPU Frequency
+#alias f='cat /proc/cpuinfo | grep "cpu MHz" | sort -r'
+alias f="cpufreq-info | grep 'CPU frequency'"
+alias network='sudo /etc/init.d/network-manager start'
+#alias cputemp='sensors | grep temp | head -n 8 && sensors | grep fan1 && sensors | grep fan2'
+alias ping='ping -c 3'
+alias disk-io='sudo iotop -o'
+#alias xterm='xterm -fa Inconsolata -fs 14 -bg black -fg green -geometry 130x40'
+
+
+alias nab='grep -i "nab" ~/Documents/info'
+
+#alias youtube-to-mp3='youtube-dl --extract-audio -f bestaudio --audio-format mp3 --audio-quality 0 -l'
+alias youtube-audio='~/.local/bin/yt-dlp --extract-audio --audio-format mp3'
+alias cal='cal -A 1'
+#alias xterm='xterm -fa Inconsolata -fs 14 -bg black -fg green -geometry 130x40'
+alias ka=killall
+
+#alias youtube-to-mp3='youtube-dl --extract-audio -f bestaudio --audio-format mp3 --audio-quality 0 -l'
+#alias youtube-audio='youtube-dl --extract-audio'
+alias youtube-dl='~/.local/bin/yt-dlp'
+alias network-monitor='nload -u K wlp8s0'
+#alias bandwidth-monitor='nload -u K wlan0'
+alias bandwidth-monitor='nload -u K wlp4s0'
+alias reset-chrome='rm -fRv ~/.config/chromium/Default/Web\ Data'
+alias reset-google-chrome='rm -fRv ~/.config/google-chrome/Default/Web\ Data'
+alias Cp='cp -Rv'
+alias mobile='grep Mobile info'
+alias reset-swap='sudo swapoff -a && sudo swapon -a'
+alias ipython-reset='rm -fv ~/.ipython/profile_default/history.sqlite'
+alias clear-ipython='rm -fv ~/.ipython/profile_default/history.sqlite'
+#alias clear-history='cat /dev/null > ~/.bash_history && history -c && exit'
+alias clear-history='cat /dev/null > ~/.zsh_history && history -c && exit'
+alias cafeine='cat /dev/urandom | hexdump -C | grep "ca fe"'
+alias backup-config='cp -fRuv ~/.i3 /library/dot-files && cp -fRv ~/.config/ /library/dot-files && cp -fRv ~/goprojects /library'
+alias Rm='rm -fRv'
+alias del=Rm
+alias cp='cp -fRv'
+alias copy='cp -fRv'
+
+
+alias v='vim'
+alias conf='vim ~/.i3/config'
+
+# rotate, transform encode video
+alias video-rotate-transform=transmageddon
+
+
+alias dl='cd ~/Downloads'
+
+# Only list directory listings
+alias lst='tree -d -L 1'
+alias lsd='ls -ld -- */'
+
+alias gtoken='cat ~/Documents/github-token-key.txt'
+alias kill-pacman-gui='killall pamac-manager'
+
+# Postgresql admin
+alias postgress-gui-admin='dbeaver'
+alias format='gofmt -w -s .'
+alias dmesg='sudo dmesg -HTx'
+alias gpg-import-key='gpg --keyserver keyserver.ubuntu.com --recv-key'
+alias clear-journal='sudo journalctl --rotate && sudo journalctl --vacuum-time=1s'
+alias run='go run main.go'
+alias python=ipython3
+alias import-key-gpg='gpg --keyserver hkps://keyserver.ubuntu.com --recv-key'
+alias get-class-i3='xprop'
+alias termite='alacritty'
+alias sound-output-device='pavucontrol-qt'
+alias ntop='sudo nethogs'
+
+alias list='exa -l'
+alias lf=list
+alias youtube-yt-dlp=yt-dlp
+alias youtube-terminal-watch=/usr/local/bin/ytfzf
+alias screen-capture='scrot -s'
+alias print-screen=screen-capture
+alias hss='hugo server --noHTTPCache'
+alias fuzzy-finder='fzf'
+alias ipconfig=ifconfig
+
+alias terminus-17="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Terminus bold 17'\""
+alias terminus-18="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Terminus bold 18'\""
+
+alias monaco-14="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Monaco bold 14'\""
+alias monaco-15="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Monaco bold 15'\""
+alias monaco-16="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Monaco bold 16'\""
+alias monaco-17="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Monaco bold 17'\""
+alias monaco-18="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Monaco bold 18'\""
+alias monaco-20="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Monaco bold 20'\""
+
+alias terminess-terminal-bold-14="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'TerminessTTF NF bold 14'\""
+alias terminess-terminal-bold-14.5="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'TerminessTTF NF bold 14.5'\""
+alias terminess-terminal-bold-15="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'TerminessTTF NF bold 15'\""
+
+
+alias consolas-terminal-bold-18="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Consolas bold 18'\""
+alias consolas-terminal-bold-20="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Consolas bold 20'\""
+
+alias inconsolata-terminal-bold-16="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Inconsolata bold 16'\""
+alias inconsolaata-terminal-bold-18="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Inconsolata bold 18'\""
+alias inconsolata18="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Inconsolata 18'\""
+
+alias takaogothic-terminal-bold-14="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'TakaoGothic bold 15'\""
+
+alias fantasque-terminal-bold-15="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Fantasque Sans Mono bold 15'\""
+alias fantasque-terminal-bold-18="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Fantasque Sans Mono bold 18'\""
+alias fantasque-terminal-bold-20="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Fantasque Sans Mono bold 20'\""
+
+alias iosevka-terminal-14="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Iosevka 14'\""
+
+alias iosevka-Fixed-SS18-terminal-14="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Iosevka Fixed SS18 bold 14'\""
+
+alias iosevka-18="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Iosevka Semibold 18'\""
+alias iosevka-17="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Iosevka Semibold 17'\""
+
+alias nerd-14="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'JetBrainsMono Nerd Font bold 13'\""
+
+alias meslo-14="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'MesloLGS bold 14'\""
+
+alias hack-nerd-12="dconf write /org/gnome/terminal/legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9/font \"'Hack Nerd Font Mono bold 12'\""
+
+
+
+
+alias pdf=qpdfview
+alias pdf='qpdfview 2> /dev/null'
+
+
+alias ll='exa -l'
+alias helix=hx
+alias update-rust='rustup update'
+alias root='sudo -s'
+#alias y='ytop -s -c monokai'
+alias rt='ytop'
+alias gt='gotop'
+alias clean-packages='sudo pacman -Scc'
+alias fonts-list='fc-list : family style'
+alias free='free -h'
+alias print-screen='feh'
+alias apt='sudo apt'
+alias find='find -L'
+alias lib='cd /library'
+alias more=less
+alias des=cd\ ~/Desktop
+alias dps='docker ps'
+alias rabbit='docker run -d --name rabbitmq -p 5672:5672 -p 15672:15672 rabbitmq:3.11-management'
+alias phd='VBoxManage startvm PhD'
+alias forge='forge fmt && forge'
+alias du=gdu
+alias ydl=youtube-dl
+alias rabbitmqctl='docker exec -it rabbitmq rabbitmqctl'
+alias rabbitmqadmin='docker exec -it rabbitmq rabbitmqadmin'
+alias ft='forge test'
+alias fm='forge test --mt'
+alias fb='forge build'
+alias go-test-cover='go test -cover -v ./...'
+alias reset-gnome-shell='pkill -HUP gnome-shell'
+alias encrypt='gpg -c'
+alias yc='yarn chain'
+alias ys='yarn start'
+alias yd='yarn deploy --reset'
+alias find-string='grep -lri'
+alias list-dir='ll -d */'
+alias vercel-checktypes='yarn next:check-types'
+alias clear-chisel='rm -f .foundry/.chisel_history'
+alias journal-usage='journalctl -f'
+alias train='sl -e'
+alias icat='kitty +kitten icat'
+alias find='find 2>/dev/null'
+alias yul-compile='solc --strict-assembly --optimize --optimize-runs 20000 --bin'
+alias ts='npx esrun'
+alias solana-test-validator='solana-test-validator --reset'
+alias python-terminal='guake &'
+alias backup-library='rsync -avh /library /media/tony/TONY-2B-GATE/library'
+alias sync-keys='anchor keys sync'
+alias show-programs='solana program show --programs'
+alias -- -='cd -'
+alias 'prevent-monitor-sleep-early=xset -dpms'
+alias speedtest='speedtest --bytes'
+alias 480='ssh t480s'
+alias lap=480
+alias monitor-disable-auto-off='xset -dpms'
+alias kill='kill -9'
+alias h=history
+alias y=ytop
+alias yt=ytop
+alias gt=ytop
+#alias stm='cat ~/info | grep -i stm'
+alias stm='cat ~/Documents/sensors.txt'
+alias cc='cargo build --target thumbv7em-none-eabihf'
+alias armread='cargo readobj --target thumbv7em-none-eabihf --'
+alias plan="cat ~/iot-engineer/PLAN.md"
+alias notepad=cosmic-edit
+alias apt-fix='sudo dpkg --configure -a'
+alias hg='hugo server --disableFastRender'
+alias cr="cls && cargo clean && cargo run --release"
+alias reset-nucleo-whilst-hold-black-reset='probe-rs run --chip STM32F446RETx --protocol swd --connect-under-reset target/thumbv7em-none-eabihf/debug/rtic_blink'
+alias reset-board-nucleo-whilst-hold-blue-reset='probe-rs erase --chip STM32F446RETx --protocol swd --connect-under-reset'
+alias board-reset=reset-board-nucleo-whilst-hold-blue-reset
+#alias n1='cls && cargo build --release && probe-rs run --probe 0483:374b:0671FF3833554B3043164817 --chip STM32F446RETx target/thumbv7em-none-eabihf/release/wk2-lora-sensor-fusion'
+#alias n2='cls && cargo build --release --bin node2 && probe-rs run --probe 0483:374b:066DFF3833584B3043115433 --chip STM32F446RETx target/thumbv7em-none-eabihf/release/node2'
+# These work in any week directory
+#alias modbus_1='cargo clean && cls && cargo build --release && probe-rs run --probe 0483:374b:0671FF3833554B3043164817 --chip STM32F446RETx target/thumbv7em-none-eabihf/release/$(basename $PWD)'
+
+
+alias plan='cat ~/dev/4-month-plan/DOCS/PLAN.md'
+alias modbus_1='cargo clean && cargo build --release && probe-rs run --probe 0483:374b:0671FF3833554B3043164817 --chip STM32F446RETx target/thumbv7em-none-eabihf/release/modbus_1'
+alias modbus_2='cargo clean && cargo build --release && probe-rs run --probe 0483:374b:066DFF3833584B3043115433 --chip STM32F446RETx target/thumbv7em-none-eabihf/release/modbus_2'
+alias erase_modbus_1='probe-rs erase --probe 0483:374b:0671FF3833554B3043164817 --chip STM32F446RETx --protocol swd --connect-under-reset'
+alias erase_modbus_2='probe-rs erase --probe 0483:374b:066DFF3833584B3043115433 --chip STM32F446RETx --protocol swd --connect-under-reset'

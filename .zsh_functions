@@ -1,0 +1,29 @@
+# ~/.zsh_rust_aliases
+
+c() {
+  clear
+  echo "Formatting code..."
+  if ! command cargo fmt; then
+    echo "⚠️ Formatting failed. Fix your code first!"
+    return 1
+  fi
+
+  echo "Running project quietly..."
+  if ! command cargo run --quiet; then
+    echo "⚠️ Run failed. Check errors above."
+    return 1
+  fi
+
+  echo "✅ Done!"
+}
+
+
+update() {
+  sudo apt-get update && \
+  sudo apt-get upgrade && \
+  sudo apt-get autoremove -y && \
+  sudo apt-get autoclean && \
+  echo "System updated successfully at $(date)"
+}
+
+

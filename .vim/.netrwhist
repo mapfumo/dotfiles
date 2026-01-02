@@ -1,0 +1,11 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =9
+let g:netrw_dirhist_9='/home/tony/.oh-my-zsh'
+let g:netrw_dirhist_8='/home/tony/.config/termite'
+let g:netrw_dirhist_7='/home/tony/Documents'
+let g:netrw_dirhist_6='/home/tony/hello'
+let g:netrw_dirhist_5='/home/tony/multi-slices'
+let g:netrw_dirhist_4='/home/tony/.config/termite'
+let g:netrw_dirhist_3='/home/tony/go-tutorials/blockchain-fronm-scratch/database/genesis.json'
+let g:netrw_dirhist_2='/home/tony/go-tutorials/hello-go'
+let g:netrw_dirhist_1='/home/tony/.config/termite'
